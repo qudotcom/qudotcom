@@ -32,11 +32,11 @@ I build and evaluate ML systems end to end: **LLM agents and RAG**, **time-serie
 
 ### 💼 Experience
 
-- **ML Intern, Conversational AI: CRSC (deployed at BMCI Bank)** · May–Aug 2026
+- **ML Intern, Conversational AI: CRSC (deployed at BMCI Bank)** · May–Aug 2026<br>
   Owned the Moroccan Darija language component of a voice AI system that trains bank sales teams.
-- **Data Science & Modelling Intern: Bank Al-Maghrib (Central Bank of Morocco)** · Jul–Aug 2025
+- **Data Science & Modelling Intern: Bank Al-Maghrib (Central Bank of Morocco)** · Jul–Aug 2025<br>
   GDP nowcasting with Reservoir Computing: preprocessing, feature engineering, tuning and evaluation. **+25% accuracy** over classical baselines; dashboard and results presented to senior management.
-- **President: Centrale Quanta Club, École Centrale Casablanca** · 2025–2026
+- **President: Centrale Quanta Club, École Centrale Casablanca** · 2025–2026<br>
   Led student research projects, technical conferences and ML workshops.
 
 ### 🔭 Featured projects
@@ -71,10 +71,10 @@ I build and evaluate ML systems end to end: **LLM agents and RAG**, **time-serie
 
 ### 🛠️ Skills
 
-**LLMs & NLP:** RAG · agents · LangChain · HuggingFace Transformers · ChromaDB · llama.cpp / GGUF · low-resource & multilingual NLP
-**Forecasting & ML:** time-series forecasting · nowcasting · backtesting · out-of-sample validation · PyTorch · PyTorch Geometric · TensorFlow · scikit-learn · LightGBM · pandas · NumPy
-**Optimization:** Google OR-Tools (CP-SAT) · Gurobi (MILP) · genetic algorithms · Qiskit · PennyLane
-**Engineering:** Python · FastAPI · Docker · REST APIs · Slurm · Git · JavaScript
+- **LLMs & NLP:** RAG · agents · LangChain · HuggingFace Transformers · ChromaDB · llama.cpp / GGUF · low-resource & multilingual NLP
+- **Forecasting & ML:** time-series forecasting · nowcasting · backtesting · out-of-sample validation · PyTorch · PyTorch Geometric · TensorFlow · scikit-learn · LightGBM · pandas · NumPy
+- **Optimization:** Google OR-Tools (CP-SAT) · Gurobi (MILP) · genetic algorithms · Qiskit · PennyLane
+- **Engineering:** Python · FastAPI · Docker · REST APIs · Slurm · Git · JavaScript
 
 ### 🎓 Education
 
